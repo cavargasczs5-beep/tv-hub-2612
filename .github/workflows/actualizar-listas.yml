@@ -1,0 +1,49 @@
+name: Actualizar TV unificada
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 */6 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-tv-unificada
+  cancel-in-progress: false
+
+jobs:
+  unificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Ejecutar unificador
+        run: python -u scripts/unificar_tiviate.py
+
+      - name: Confirmar y subir listas validadas
+        run: |
+          if [ ! -s tv_unificada.m3u ] || [ ! -s catalogo_respaldo.m3u ]; then
+            echo "Faltan archivos de salida validados; no se publica."
+            exit 1
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@https://github.com"
+          git add tv_unificada.m3u catalogo_respaldo.m3u
+          if [ -d cache ]; then
+            git add cache
+          fi
+          if git diff --cached --quiet; then
+            echo "Sin cambios nuevos."
+          else
+            git commit -m "Actualizar tv_unificada.m3u"
+            git push
+          fi
