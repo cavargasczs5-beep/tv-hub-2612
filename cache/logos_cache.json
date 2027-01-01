@@ -4539,6 +4539,10 @@
     "ok": true,
     "ts": 1798644014
   },
+  "https://dajatv.com/wp-content/uploads/2021/09/logo_daja_2.png": {
+    "ok": true,
+    "ts": 1798764542
+  },
   "https://dancefm.es/wp-content/uploads/2020/04/logo-web-png-1024x169.png": {
     "ok": true,
     "ts": 1798644014
@@ -10715,6 +10719,10 @@
     "ok": true,
     "ts": 1798644025
   },
+  "https://i.imgur.com/Yb4lhpG.png": {
+    "ok": true,
+    "ts": 1798764542
+  },
   "https://i.imgur.com/Ybp6YKD.png": {
     "ok": true,
     "ts": 1798644025
@@ -16387,6 +16395,10 @@
     "ok": false,
     "ts": 1798644038
   },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/ESPN_7_logo.svg/960px-ESPN_7_logo.svg.png": {
+    "ok": true,
+    "ts": 1798764543
+  },
   "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png": {
     "ok": false,
     "ts": 1798644038
@@ -17002,6 +17014,10 @@
   "https://www.vivalivetv.com/public/files/shows/0/1/3664-294x165-FFFFFF.jpg": {
     "ok": true,
     "ts": 1798644040
+  },
+  "https://www.vivalivetv.com/public/files/shows/0/1/3738-294x165-FFFFFF.jpg": {
+    "ok": true,
+    "ts": 1798764543
   },
   "https://www.vivalivetv.com/public/files/shows/0/1/3759-294x165-FFFFFF.jpg": {
     "ok": true,
