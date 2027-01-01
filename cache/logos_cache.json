@@ -4535,6 +4535,18 @@
     "ok": true,
     "ts": 1798644014
   },
+  "https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaycocina_nac.png": {
+    "ok": true,
+    "ts": 1798807527
+  },
+  "https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaypromesa_nac.png": {
+    "ok": true,
+    "ts": 1798807527
+  },
+  "https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaysomoscine_nac.png": {
+    "ok": true,
+    "ts": 1798807527
+  },
   "https://ctvbolivia.com/wp-content/uploads/2026/06/Red-Nacional.png": {
     "ok": true,
     "ts": 1798644014
@@ -6374,6 +6386,10 @@
   "https://i.ibb.co/Swd9NP7n/music-tv-granada.png": {
     "ok": true,
     "ts": 1798644022
+  },
+  "https://i.ibb.co/TxJWSBds/A24-2025-svg.png": {
+    "ok": true,
+    "ts": 1798807527
   },
   "https://i.ibb.co/VBJhHkJ/Fda27b8e352949c39c8d88de33a284a4.png": {
     "ok": true,
@@ -8231,6 +8247,10 @@
     "ok": true,
     "ts": 1798644024
   },
+  "https://i.imgur.com/D65iNay.png": {
+    "ok": true,
+    "ts": 1798807527
+  },
   "https://i.imgur.com/D6gAezp.png": {
     "ok": true,
     "ts": 1798644024
@@ -9855,6 +9875,10 @@
     "ok": true,
     "ts": 1798644025
   },
+  "https://i.imgur.com/RYqyAaZ.jpeg": {
+    "ok": true,
+    "ts": 1798807527
+  },
   "https://i.imgur.com/ReZXqWR.png": {
     "ok": true,
     "ts": 1798644025
@@ -11371,6 +11395,10 @@
     "ok": true,
     "ts": 1798644026
   },
+  "https://i.imgur.com/e3Z2wzG.png": {
+    "ok": true,
+    "ts": 1798807527
+  },
   "https://i.imgur.com/e3biTY5.png": {
     "ok": true,
     "ts": 1798644026
@@ -12286,6 +12314,10 @@
   "https://i.imgur.com/mdfiWG9.png": {
     "ok": true,
     "ts": 1798644026
+  },
+  "https://i.imgur.com/mdpIRoW.png": {
+    "ok": true,
+    "ts": 1798807527
   },
   "https://i.imgur.com/mev90pC.jpg": {
     "ok": true,
@@ -13351,6 +13383,10 @@
     "ok": true,
     "ts": 1798644027
   },
+  "https://i.imgur.com/vr0g3u1.png": {
+    "ok": true,
+    "ts": 1798807527
+  },
   "https://i.imgur.com/vrSFUwv.png": {
     "ok": true,
     "ts": 1798644027
@@ -13863,6 +13899,10 @@
     "ok": true,
     "ts": 1798644027
   },
+  "https://i.postimg.cc/PJ46GHTH/SC.jpg": {
+    "ok": true,
+    "ts": 1798807527
+  },
   "https://i.postimg.cc/PJ5vX5Fx/redbulltv.png": {
     "ok": true,
     "ts": 1798644027
@@ -14010,6 +14050,10 @@
   "https://i.postimg.cc/zv3CmB3D/aurora-media-films.png": {
     "ok": true,
     "ts": 1798644028
+  },
+  "https://i.ytimg.com/vi/-O-nINVghbE/hqdefault.jpg": {
+    "ok": true,
+    "ts": 1798807527
   },
   "https://i.ytimg.com/vi/5-UGW5zoc48/hqdefault.jpg": {
     "ok": true,
@@ -14406,6 +14450,10 @@
   "https://images.pluto.tv/channels/6298bd10d88ef000073f16b7/colorLogoPNG.png": {
     "ok": true,
     "ts": 1798644029
+  },
+  "https://images.pluto.tv/channels/629a066860ef810008267b70/colorLogoPNG.png?w=512": {
+    "ok": true,
+    "ts": 1798807527
   },
   "https://images.pluto.tv/channels/629a066860ef810008267b70/solidLogoPNG.png?w=512": {
     "ok": true,
@@ -14919,6 +14967,10 @@
     "ok": true,
     "ts": 1798644031
   },
+  "https://ladescargatv.com/wp-content/uploads/2026/03/file_00000000863461f8844305726f78ecbd-1-Photoroom-2.jpg": {
+    "ok": false,
+    "ts": 1798807527
+  },
   "https://lahoratv.org/imagen/lahora.jpeg": {
     "ok": true,
     "ts": 1798644031
@@ -15330,6 +15382,10 @@
   "https://pratteltv.lat/wp-content/uploads/2026/05/cropped-V2.jpg": {
     "ok": false,
     "ts": 1798644033
+  },
+  "https://premium.futvcr.com/assets/img/logo-premium.png": {
+    "ok": true,
+    "ts": 1798807527
   },
   "https://primired.vercel.app/imgs/primired-logo.png": {
     "ok": true,
@@ -15959,6 +16015,14 @@
     "ok": true,
     "ts": 1798644036
   },
+  "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES33000036Q_20260901T054134SQUARE.png": {
+    "ok": true,
+    "ts": 1798807527
+  },
+  "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3300004P0_20250819T033238SQUARE.png": {
+    "ok": true,
+    "ts": 1798807527
+  },
   "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3600001Y7_20260505T035729SQUARE.png": {
     "ok": true,
     "ts": 1798644036
@@ -16050,6 +16114,10 @@
   "https://ugc.production.linktr.ee/7ef61237-c46d-456b-afe3-a42ef49a979e_Mejorado2.png": {
     "ok": true,
     "ts": 1798644036
+  },
+  "https://unetvhn.com/wp-content/uploads/2022/09/logo-1.png": {
+    "ok": false,
+    "ts": 1798807528
   },
   "https://unifranz.edu.bo/wp-content/themes/unifranz-web/public/images/logos/logo-light-min.442cee.svg": {
     "ok": false,
